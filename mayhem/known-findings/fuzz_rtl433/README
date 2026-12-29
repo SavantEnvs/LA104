@@ -1,0 +1,9 @@
+Dropped target (upstream bug): bt_rain_callback (tools/rtl433/rtltest/devices/bt_rain.c:39) indexes
+bitbuffer->bits_per_row[-1] whenever bitbuffer_find_repeated_row() finds no repeated row, which is the case for
+nearly every input. convert() (main.cpp) runs every decoder, so UBSan aborts on every input, e.g. 8 zero bytes.
+fuzz_rtl433.cpp was built with tools/rtl433/rtltest/{bitbuffer,pulse_demod,util,data,decoder_util}.c, devices/*.c
+(not flex.c), main.cpp compiled with -Dmain=rtl433_demo_main, and a no-op allocreset().
+
+Update: the target is back as fuzz_rtl433 (mayhem/fuzz_rtl433/): its harness runs every decoder except bt_rain, so
+this bug stays a known finding instead of halting every run. This directory keeps the original all-decoder harness
+and the crashing input (`crash-zeros8`).

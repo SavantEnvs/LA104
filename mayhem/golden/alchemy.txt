@@ -1,0 +1,11 @@
+Running tests
+Oregon scientific weather station: Temperature: 0.8øC, Humidity: 76%
+Samsung TV remote control: volume + (e0e0e01f)
+Unknown protocol 1 (manchester): Raw: a34c4792187fbed5aae154 (88 bits)
+Unknown protocol 2 (pulse code): Raw: a0be621624 (40 bits)
+Unknown protocol 3 (gap code): Raw: eac8b52521 (39 bits)
+Unknown protocol 4 (pulse code): Raw: a0bf616618 (40 bits)
+Unknown protocol 3 (gap code): Raw: d7d169cc01 (38 bits)
+Unknown protocol 3 (gap code): Raw: 582483fd1 (34 bits)
+Oregon scientific weather station: Wind: 2 kmh (2), Heading: 10
+Unknown protocol 3 (gap code): Raw: 583883fc1 (34 bits)

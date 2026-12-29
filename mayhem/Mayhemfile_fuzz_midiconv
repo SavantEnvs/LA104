@@ -1,0 +1,9 @@
+project: savantenvs/LA104
+target: fuzz_midiconv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_midiconv/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_midiconv
+    libfuzzer: true
+    timeout: 5

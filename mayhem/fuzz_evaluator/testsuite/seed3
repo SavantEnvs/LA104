@@ -1,0 +1,1 @@
+MEM::Write32(0x40010800, 0xdeadbeef)

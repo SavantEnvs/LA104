@@ -1,0 +1,8 @@
+data_0 = a291405a
+data_1 = 573
+data_2 = 6043f50
+$model = 7d2
+crc = 1
+rainRate100i = 0
+rainTotal1000i = ebd7
+

@@ -1,0 +1,1 @@
+LCD::BufferBegin(CRect(0, 0, 100, 100))
